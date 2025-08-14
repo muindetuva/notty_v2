@@ -40,3 +40,31 @@ nav a {
   border-radius: 8px;
   display: inline-block;
 }
+
+
+#note-form {
+   
+}
+
+#note-form .form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 10px;
+}
+
+.form-group label {
+    font-weight: bold;
+}
+
+.form-group input {
+    padding: 4px 6px;
+}
+
+#note-form button {
+    background-color: #4654a3;
+    color: white;
+    outline: none;
+    border-radius: 6px;
+    padding: 6px 10px;
+    cursor: pointer;
+}
