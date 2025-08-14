@@ -1,0 +1,24 @@
+body {
+  font-family: "Poppins", sans-serif;
+  padding: 10px;
+  margin: 0;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav h1 {
+  color: #4654a3;
+}
+
+nav a {
+    background-color: #4654a3;
+    color: white;
+    padding: 4px 6px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+}
