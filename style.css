@@ -68,3 +68,13 @@ nav a {
     padding: 6px 10px;
     cursor: pointer;
 }
+
+#notes-container-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#notes-container-header select {
+  padding: 10px;
+}

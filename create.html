@@ -15,6 +15,9 @@
     <!-- My Stylesheet -->
     <link rel="stylesheet" href="style.css" />
 
+    <!-- My Javascript Files -->
+     <script defer src="create.js"></script>
+
     <title>Notty</title>
   </head>
   <body>
@@ -30,12 +33,12 @@
         <form id="note-form">
             <div class="form-group">
                 <label for="category">Category</label>
-                <input type="text" id="category">
+                <input type="text" id="category" required>
             </div>
 
             <div class="form-group">
                 <label for="note">Your Note</label>
-                <input type="text" id="note">
+                <input type="text" id="note" required>
             </div>
 
             <button type="submit">Add Note</button>
