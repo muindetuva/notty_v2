@@ -15,10 +15,28 @@ nav h1 {
 }
 
 nav a {
-    background-color: #4654a3;
-    color: white;
-    padding: 4px 6px;
-    border-radius: 5px;
-    text-decoration: none;
-    font-size: 14px;
+  background-color: #4654a3;
+  color: white;
+  padding: 4px 6px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.note-card {
+  margin: 10px;
+  padding: 4px 6px;
+  border-radius: 6px;
+  box-shadow: 1px 1px 3px 0px rgba(0, 0, 0, 0.75);
+  -webkit-box-shadow: 1px 1px 3px 0px rgba(0, 0, 0, 0.75);
+  -moz-box-shadow: 1px 1px 3px 0px rgba(0, 0, 0, 0.75);
+}
+
+.note-card .cat {
+  background-color: #4654a3;
+  color: white;
+  font-size: 13px;
+  padding: 3px 10px;
+  border-radius: 8px;
+  display: inline-block;
 }
