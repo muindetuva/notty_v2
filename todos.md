@@ -14,3 +14,5 @@
 - Use a backend API to store notes and sync the data across the backend and what's stored in localstorage
 
 - Export and import // If we have time.
+
+- Structure of the note { "body" : "Launch V1 of Stub", "category": "sideprojects"}
