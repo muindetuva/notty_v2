@@ -23,7 +23,7 @@ addNoteForm.addEventListener('submit', (e) => {
     // Add the note to our array.
     const noteObject = {"category": categoryInput.value, "body": noteInput.value};
 
-    notes.push(noteObject);
+    notes.unshift(noteObject);
     console.log(notes)
 
     // Store notes
